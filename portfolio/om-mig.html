@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Om mig – Silke Baltzer Price</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body class="page-om-mig">
+    <a class="skip-link" href="#indhold">Gå til hovedindhold</a>
+
+    <!-- Navigationen bruges både i headeren og i den mobile dialog. -->
+    <header class="site-header">
+        <a class="site-logo" href="index.html" aria-label="Silke Baltzer Price – Forside">
+            <span class="logo-initials" aria-hidden="true">SP</span>
+            <span class="logo-name" aria-hidden="true">Silke Baltzer<br> Price</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Åbn menu"
+                aria-expanded="false" aria-controls="mobilmenu" hidden>
+            <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" aria-label="Hovedmenu">
+            <ul class="nav-list">
+                <li><a href="index.html">Forside</a></li>
+                <li><a href="om-mig.html" aria-current="page">Om mig</a></li>
+                <li><a href="projekter.html">Projekter</a></li>
+            </ul>
+        </nav>
+        <dialog class="mobile-menu" id="mobilmenu" aria-label="Menu">
+            <button class="menu-close" type="button" aria-label="Luk menu" autofocus>
+                <span aria-hidden="true">×</span>
+            </button>
+        </dialog>
+    </header>
+
+    <main id="indhold" tabindex="-1">
+        <h1 class="page-title about-title">Om mig:</h1>
+        <section class="about-section" aria-label="Portræt og kompetencer">
+            <figure class="photo-collage photo-collage--about">
+                <div class="photo-frame">
+                    <img class="portrait" src="images/portrait-about.webp" width="776" height="1024"
+                         alt="Silke Baltzer Price foran en væg med trælister">
+                </div>
+                <img class="photo-clip" src="images/metal-clip.png" width="409" height="420" alt="">
+            </figure>
+            <ul class="skills-list">
+                    <li class="skills-item">Design<span class="checkmark" aria-hidden="true"></span></li>
+                    <li class="skills-item">Digitalt indhold<span class="checkmark" aria-hidden="true"></span></li>
+                    <li class="skills-item">Brugeroplevelser<span class="checkmark" aria-hidden="true"></span></li>
+                    <li class="skills-item">realistisk<span class="checkmark" aria-hidden="true"></span></li>
+                    <li class="skills-item">engageret<span class="checkmark" aria-hidden="true"></span></li>
+            </ul>
+        </section>
+
+        <section class="about-details" aria-label="Kalender og personlig beskrivelse">
+            <!-- Tabellen gengiver datoerne fra designet og fremhæver fødselsdagen. -->
+            <table class="calendar">
+                <caption>Januar<span class="visually-hidden"> 2027</span></caption>
+                <thead lang="en">
+                    <tr>
+                            <th scope="col" aria-label="Mandag">Monday</th>
+                            <th scope="col" aria-label="Tirsdag">Tuesday</th>
+                            <th scope="col" aria-label="Onsdag">Wednesday</th>
+                            <th scope="col" aria-label="Torsdag">Thursday</th>
+                            <th scope="col" aria-label="Fredag">Friday</th>
+                            <th scope="col" aria-label="Lørdag">Saturday</th>
+                            <th scope="col" aria-label="Søndag">Sunday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td>1</td>
+                            <td>2</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td class="calendar-highlight">
+                                <time datetime="2027-01-04">4</time>
+                                <span>min fødselsdag</span>
+                                <img src="images/danish-flags.png" width="220" height="146" alt="">
+                            </td>
+                            <td>5</td>
+                            <td>6</td>
+                            <td>7</td>
+                            <td>8</td>
+                            <td>9</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>12</td>
+                            <td>13</td>
+                            <td>14</td>
+                            <td>15</td>
+                            <td>16</td>
+                            <td>17</td>
+                        </tr>
+                        <tr>
+                            <td>18</td>
+                            <td>19</td>
+                            <td>20</td>
+                            <td>21</td>
+                            <td>22</td>
+                            <td>23</td>
+                            <td>24</td>
+                        </tr>
+                        <tr>
+                            <td>25</td>
+                            <td>26</td>
+                            <td>27</td>
+                            <td>28</td>
+                            <td>29</td>
+                            <td>30</td>
+                            <td>31</td>
+                        </tr>
+                </tbody>
+            </table>
+            <div class="decorated-text about-description">
+                <p>Jeg er 22 år og til hverdag læser jeg til multimediedesigner.
+                    Jeg bor i Roskilde sammen med min kæreste, og udover at læse til
+                    multimediedesigner, arbejder jeg også i en delikatesse hvor jeg laver smørbrød.</p>
+                <p>I min fritid kan jeg godt lide at være kreativ med fx at lave
+                    mine egne fødselsdags / julekort osv. Jeg kan godt lide at høre musik,
+                    spise god mad og være sammen med min familie.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Grid flytter det samme kontaktfelt fra mobilfooteren til venstre på desktop. -->
+    <footer class="site-footer">
+        <nav class="page-navigation" aria-label="Navigation nederst">
+            <ul>
+                <li><a href="index.html">Forside<img src="images/navigation-arrow.svg" width="71" height="15" alt=""></a></li>
+                <li><a href="om-mig.html" aria-current="page">Om mig<img src="images/navigation-arrow.svg" width="71" height="15" alt=""></a></li>
+                <li><a href="projekter.html">Projekter<img src="images/navigation-arrow.svg" width="71" height="15" alt=""></a></li>
+            </ul>
+        </nav>
+        <section class="contact-info" aria-labelledby="kontakt">
+            <h2 class="contact-heading" id="kontakt">Kontaktoplysninger</h2>
+            <address>
+                <ul class="contact-list">
+                    <li>Telefon: <a href="tel:+4581292823">81292823</a></li>
+                    <li>Mail: <a href="mailto:silkeprice9@gmail.com">silkeprice9@gmail.com</a></li>
+                    <li>Adresse: <span>4000 Roskilde</span></li>
+                </ul>
+            </address>
+        </section>
+        <div class="footer-marquee">
+            <div class="marquee-viewport">
+                <p class="visually-hidden">Silke Baltzer Price * Multimediedesigner * Portfolio</p>
+                <div class="marquee-track" aria-hidden="true">
+                    <div class="marquee-group">
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                    </div>
+                    <div class="marquee-group">
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                    </div>
+                </div>
+            </div>
+            <button class="marquee-toggle" type="button" aria-label="Sæt rulleteksten på pause"
+                    aria-pressed="false" hidden>Ⅱ</button>
+        </div>
+    </footer>
+</body>
+</html>

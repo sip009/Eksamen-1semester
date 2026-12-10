@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio – Silke Baltzer Price</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body class="page-index">
+    <a class="skip-link" href="#indhold">Gå til hovedindhold</a>
+
+    <!-- Navigationen bruges både i headeren og i den mobile dialog. -->
+    <header class="site-header">
+        <a class="site-logo" href="index.html" aria-label="Silke Baltzer Price – Forside">
+            <span class="logo-initials" aria-hidden="true">SP</span>
+            <span class="logo-name" aria-hidden="true">Silke Baltzer<br> Price</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Åbn menu"
+                aria-expanded="false" aria-controls="mobilmenu" hidden>
+            <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" aria-label="Hovedmenu">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Forside</a></li>
+                <li><a href="om-mig.html">Om mig</a></li>
+                <li><a href="projekter.html">Projekter</a></li>
+            </ul>
+        </nav>
+        <dialog class="mobile-menu" id="mobilmenu" aria-label="Menu">
+            <button class="menu-close" type="button" aria-label="Luk menu" autofocus>
+                <span aria-hidden="true">×</span>
+            </button>
+        </dialog>
+    </header>
+
+    <main id="indhold" tabindex="-1">
+        <section class="home-hero">
+            <h1 class="page-title">Portfolio</h1>
+            <!-- Fotografiet, papiret, klipsen og seglet udgør hvert sit lag. -->
+            <figure class="photo-collage photo-collage--home">
+                <div class="photo-frame">
+                    <img class="portrait" src="images/portrait-home.webp" width="701" height="775"
+                         alt="Silke Baltzer Price foran en mørk træfacade" fetchpriority="high">
+                </div>
+                <img class="photo-clip" src="images/metal-clip.png" width="409" height="420" alt="">
+                <img class="wax-seal" src="images/wax-seal.png" width="480" height="457" alt="">
+            </figure>
+            <p class="hero-name"><span>Silke</span> Baltzer Price</p>
+        </section>
+
+        <div class="decorated-text home-intro">
+            <p>Multimediedesignstuderende med interesse for kreativt indhold,
+                som fx hjemmesider, kampanger, annoncer og sociale medier.</p>
+            <p>Min vision er at skabe en kreativ og digital løsning, hvor æstetik
+                og funktionalitet går hånd i hånd.</p>
+        </div>
+    </main>
+
+    <!-- Grid flytter det samme kontaktfelt fra mobilfooteren til venstre på desktop. -->
+    <footer class="site-footer">
+        <nav class="page-navigation" aria-label="Navigation nederst">
+            <ul>
+                <li><a href="index.html" aria-current="page">Forside<img src="images/navigation-arrow.svg" width="71" height="15" alt=""></a></li>
+                <li><a href="om-mig.html">Om mig<img src="images/navigation-arrow.svg" width="71" height="15" alt=""></a></li>
+                <li><a href="projekter.html">Projekter<img src="images/navigation-arrow.svg" width="71" height="15" alt=""></a></li>
+            </ul>
+        </nav>
+        <section class="contact-info" aria-labelledby="kontakt">
+            <h2 class="contact-heading" id="kontakt">Kontaktoplysninger</h2>
+            <address>
+                <ul class="contact-list">
+                    <li>Telefon: <a href="tel:+4581292823">81292823</a></li>
+                    <li>Mail: <a href="mailto:silkeprice9@gmail.com">silkeprice9@gmail.com</a></li>
+                    <li>Adresse: <span>4000 Roskilde</span></li>
+                </ul>
+            </address>
+        </section>
+        <div class="footer-marquee">
+            <div class="marquee-viewport">
+                <p class="visually-hidden">Silke Baltzer Price * Multimediedesigner * Portfolio</p>
+                <div class="marquee-track" aria-hidden="true">
+                    <div class="marquee-group">
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                    </div>
+                    <div class="marquee-group">
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                        <span>Silke Baltzer Price * Multimediedesigner * Portfolio *</span>
+                    </div>
+                </div>
+            </div>
+            <button class="marquee-toggle" type="button" aria-label="Sæt rulleteksten på pause"
+                    aria-pressed="false" hidden>Ⅱ</button>
+        </div>
+    </footer>
+</body>
+</html>
